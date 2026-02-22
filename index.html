@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Premium 숫자야구</title>
+    <meta name="description" content="고급스러운 디자인의 숫자야구 게임을 즐겨보세요. 중복 없는 3자리 숫자를 맞히는 지능 테스트!" />
+    <link rel="stylesheet" href="./index.css" />
+  </head>
+  <body>
+    <div id="app">
+      <main class="game-container">
+        <header>
+          <h1>NUMBER BASEBALL</h1>
+          <p class="subtitle">중복되지 않는 3자리 숫자를 맞혀보세요!</p>
+        </header>
+
+        <section class="input-section">
+          <form id="game-form">
+            <input 
+              type="text" 
+              id="number-input" 
+              placeholder="???" 
+              maxlength="3" 
+              autocomplete="off"
+            />
+            <button type="submit" class="btn-submit">GO</button>
+          </form>
+          <div id="status-message" class="status-message info">
+            숫자를 입력하고 시작하세요!
+          </div>
+        </section>
+
+        <section class="history-section" id="history-list">
+          <!-- History items will be injected here -->
+        </section>
+
+        <section class="control-section">
+          <button id="restart-btn" class="btn-restart">새 게임 시작하기</button>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
